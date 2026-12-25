@@ -1,0 +1,13 @@
+﻿flowchart TD
+ A[Proposals by descending confidence] --> B{Class cutoff met?}
+ B -->|Yes| C[Find nearby same-side tracks]
+ C --> D{Overlapping same-frame box?}
+ D -->|Yes| Z[Suppress]
+ D -->|No| E[Associate or create track]
+ E --> F[Update position and confidence votes]
+ F --> G{Already emitted?}
+ G -->|Yes| Z
+ G -->|No| H{Two hits and current class leads?}
+ H -->|No| W[Wait for more samples]
+ H -->|Yes| J[Emit one event and attach evidence]
+ B -->|No| Z

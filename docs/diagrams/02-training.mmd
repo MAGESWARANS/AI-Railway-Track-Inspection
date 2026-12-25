@@ -1,0 +1,14 @@
+﻿flowchart TD
+ P[Phase I five-class runs] --> V[Common validation]
+ V --> A[Model A retained]
+ A --> B[Real fine-tune B]
+ Q[Reviewed inventory and group exclusions] --> C1[Balanced real C1]
+ Q --> C2[Real and rendered C2]
+ A --> C1
+ A --> C2
+ A --> K[Development comparison]
+ B --> K
+ C1 --> K
+ C2 --> K
+ K --> G[Reject B and C candidates]
+ K --> H[Keep A with calibrated spatial check]

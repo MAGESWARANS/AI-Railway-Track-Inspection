@@ -1,0 +1,38 @@
+﻿<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rail survey · Inspection control</title><link rel="stylesheet" href="/ui/panel.css"><script defer src="/ui/panel.js"></script></head>
+<body>
+<aside id="side"><div class="brand"><svg viewBox="0 0 40 40" width="37" height="37" aria-hidden="true"><path d="M14 4L6 36M26 4L34 36M10 10H30M7 19H33M3 30H37" fill="none" stroke="#55e0c3" stroke-width="3.5"/></svg><div>Rail survey<small>INSPECTION CONTROL</small></div></div>
+<nav id="nav" aria-label="Control centre"></nav><div class="base"><small>PHASE II · WEBOTS</small>Simulation only<br>Local operator console</div></aside>
+<header><button id="menu" aria-label="Navigation" aria-controls="side">☰</button><h1 id="title">Overview</h1><div id="link" class="pill">Connecting</div><button id="panic"><i></i>Emergency stop</button><button id="reset" disabled>Reset</button></header>
+<main>
+<div class="ribbon"><b id="state">Unavailable</b><span id="reason">Waiting for controller</span><span id="feedback" role="status">No command submitted</span></div>
+<div id="note" role="alert" hidden></div>
+<section id="metrics" data-pages="0 1 2 3"></section>
+<div class="layout" id="layout">
+<article data-pages="0 1 2" id="camera"><div class="line"><h2>Stereo inspection</h2><label><input id="roi" type="checkbox" checked> Rail-head ROI</label></div>
+<div class="feeds"><figure><img id="left" alt="Left rail feed"><span hidden></span><figcaption>Left · waiting</figcaption></figure><figure><img id="right" alt="Right rail feed"><span hidden></span><figcaption>Right · waiting</figcaption></figure></div>
+<div class="line under"><b id="ai">AI unavailable</b><span id="perf"></span></div><div id="counts"></div></article>
+<article data-pages="0 3" id="route"><div class="line"><h2 id="missionTitle">Mission</h2><button data-tab="3" id="openPlan">Plan route →</button></div>
+<div id="mission"></div><div class="line"><strong id="percent">—</strong><span id="direction"></span></div><progress max="100" id="progress" value="0"></progress><div id="travel"></div><hr><small>POSITION · SIMULATED GPS</small><div id="location"></div><div class="line"><span>Accuracy unknown</span><a id="map" target="_blank" rel="noopener">View map ↗</a></div><button data-tab="2" class="primary wide">Rover controls →</button></article>
+<article data-pages="2" id="drive"><div class="line"><h2>Drive mode</h2><b id="mode"></b></div>
+<div class="buttons"><button id="auto">Autonomous</button><button id="manual">Manual</button></div>
+<div id="autoBox"><p id="routeText"></p><button data-tab="3" class="wide">Edit GPS mission</button></div>
+<div id="manualBox" hidden><p>Hold to move. Release to stop.</p><div class="buttons"><button data-hold="reverse">← Reverse</button><button data-hold="forward">Forward →</button></div></div>
+<label class="line" for="speed">Speed limit <b id="limit"></b></label><input type="range" min="3" max="20" step="1" id="speed">
+<small>0.03 – 0.20 m/s</small><p id="driveHelp"></p></article>
+<article data-pages="3" id="planner"><div class="line"><h2>GPS mission planner</h2><small>SIMULATED</small></div>
+<p>Enter latitude and longitude or select a point on the alignment.</p>
+<label>Point A · start<input id="pa" aria-label="Point A"></label><button id="current">Use current position</button>
+<label>Point B · destination<input id="pb" aria-label="Point B"></label>
+<div class="buttons"><select id="pin" aria-label="Map selection"><option value="pb">Place B</option><option value="pa">Place A</option></select><button id="validate">Validate route</button></div>
+<svg viewBox="0 0 1000 100" id="track" aria-label="Track alignment"></svg><p id="estimate"></p></article>
+<article data-pages="0 1" class="full"><div class="line"><h2>Confirmed faults</h2><button data-tab="4">Fault history →</button></div><div id="classes"></div></article>
+</div>
+<div data-pages="0 1 2 3" id="actions"><button class="primary" id="start">Start inspection</button><button id="pause">Pause</button><button id="resume">Resume</button><button id="stop">■ Stop</button><span id="help"></span></div>
+<article data-pages="4" hidden><div class="line filters"><input type="search" placeholder="Search faults or missions" aria-label="Search" id="search"><select id="kind" aria-label="Class"><option value="">All classes</option></select><select id="order" aria-label="Sort"><option>Newest</option><option>Oldest</option><option>Confidence</option><option>Chainage</option></select><button id="prev">←</button><span id="pg"></span><button id="next">→</button></div>
+<div class="scroll"><table><thead><tr><th>Fault ID / image</th><th>Classification</th><th>Latitude / longitude</th><th>GPS / accuracy</th><th>Rail / distance</th><th>Date / time</th><th>Actions</th></tr></thead><tbody id="rows"></tbody></table></div></article>
+<article id="detail" data-pages="8" hidden></article>
+<article data-pages="5" hidden><div class="line filters"><select id="reports" aria-label="Select mission"></select><span id="exports"></span></div><p id="summary"></p><iframe id="pdf" title="Mission report"></iframe></article>
+<iframe data-pages="6" id="hardware" title="Hardware identification" src="/hardware" hidden></iframe>
+<div data-pages="7" hidden><article><div class="line"><h2>System diagnostics</h2><button id="shutdown">Shut down rover</button></div><div id="diag"></div></article><article><h2>Controller and command log</h2><pre id="logs"></pre></article></div>
+<footer>Development use only · Webots coordinates mapped to simulated GPS</footer></main></body></html>

@@ -1,0 +1,13 @@
+﻿flowchart TD
+ T[128 ms camera tick] --> P[Acquire both views]
+ P --> V{Both valid?}
+ V -->|No| X[Stop on acquisition error]
+ V -->|Yes| Y{Active and ramp released?}
+ Y -->|No| I[Idle preview only]
+ Y -->|Yes| A[YOLO26n pair at size 384]
+ A --> L[Box centre ray to rail plane]
+ L --> F[Calibrated spatial and class gates]
+ F --> G[Fusion]
+ G --> C[Commit frame and events]
+ C --> U[Automatic coverage intervals]
+ C --> J[Publish latest stereo preview]

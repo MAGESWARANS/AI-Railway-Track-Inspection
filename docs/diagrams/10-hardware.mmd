@@ -1,0 +1,14 @@
+﻿flowchart TD
+ B[Battery and protection] --> P[Proposed protected distribution]
+ P --> G[Regulators]
+ G --> J[Jetson Orin Nano]
+ G --> S[STM32]
+ K[Two cameras and lighting] --> J
+ N[GNSS and wireless] <--> J
+ J <--> S
+ I[Encoders, IMU and ranging] --> S
+ S --> D[Bidirectional drivers]
+ P --> H[Independent hardware motor inhibit]
+ E[Physical emergency switch] --> H
+ H --> D
+ D --> M[Four geared motors]

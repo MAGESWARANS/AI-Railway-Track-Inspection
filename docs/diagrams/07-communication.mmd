@@ -1,0 +1,16 @@
+﻿sequenceDiagram
+ participant O as Visible console
+ participant F as Flask
+ participant B as File bus
+ participant C as Webots
+ O->>F: Heartbeat every 250 wall ms
+ F->>B: Session and lease timestamp
+ O->>F: Operator command
+ F->>B: Sequence and expiry data
+ C->>B: Read lease and command
+ C->>B: Acknowledge and publish state
+ F->>B: Read latest snapshot
+ F-->>O: Controller result and actual motion
+ C->>B: Atomic stereo packet or fallback
+ F-->>O: Latest matching packet
+ Note over B,C: Lease expires after 1.2 wall seconds

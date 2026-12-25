@@ -1,0 +1,14 @@
+﻿flowchart TD
+ A[Latitude and longitude A and B] --> B[Project onto configured alignment]
+ B --> C{Corridor and start checks pass?}
+ C -->|No| D[Reject]
+ C -->|Yes| E[Explicit start]
+ E --> F[Follow rail direction]
+ F --> G[Position and remaining distance]
+ H[Encoder increments] --> I[Cumulative path]
+ J[Adjacent automatic stereo commits] --> K[Unique covered intervals]
+ G --> L[Mission metrics]
+ I --> L
+ K --> L
+ G --> M[Approach and stop]
+ M --> N[Verify 25 mm tolerance]

@@ -1,0 +1,216 @@
+﻿type,scope,model,scene,label,epochs,planned_epochs,batch,input_px,optimizer,initial,precision,recall,mAP50,mAP50-95,images,boxes,missing_labels,schedule_pool,real_draws,synthetic_draws,accumulation,lr0,amp,seed,updates,clipped,total_s,mean_gpu,peak_C,allocated_MiB,tp,fp,fn,f1,mean_error_mm,duplicates,mission,planned_m,travel_m,stop_mm,coverage_pct,progress_pct,sim_s,wall_s,cruise_m_s,mean_pair_ms,p95_pair_ms,end_to_end_images_s,inference_images_s,max_heartbeat_ms,warnings_left,warnings_right,controller_exit,pairs,drops,publish_errors,connection_anomalies,passed,failed,source
+image validation,"last logged epoch, historical split",railway_gap_detection,Phase I,All,50,50,16,640,auto,yolo26n.pt,0.63145,0.55459,0.55241,0.25756,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/runs/detect/runs/railway_gap_detection/results.csv | ../RailwayFaultDetection/runs/detect/runs/railway_gap_detection/args.yaml
+image validation,"last logged epoch, historical split",railway_faults_5class_342,Phase I,All,37,80,8,640,auto,yolo26n.pt,0.37364,0.37829,0.34341,0.10718,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/runs/detect/runs/detect/railway_faults_5class_342/results.csv | ../RailwayFaultDetection/runs/detect/runs/detect/railway_faults_5class_342/args.yaml
+image validation,"last logged epoch, historical split",railway_faults_5class_342_clean,Phase I,All,80,80,8,640,auto,yolo26n.pt,0.54309,0.52661,0.52209,0.14517,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/runs/detect/runs/detect/railway_faults_5class_342_clean/results.csv | ../RailwayFaultDetection/runs/detect/runs/detect/railway_faults_5class_342_clean/args.yaml
+image validation,"last logged epoch, historical split",railway_faults_5class_392_spallings,Phase I,All,73,100,8,640,auto,yolo26n.pt,0.58312,0.37853,0.41921,0.14867,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/runs/detect/runs/detect/railway_faults_5class_392_spallings/results.csv | ../RailwayFaultDetection/runs/detect/runs/detect/railway_faults_5class_392_spallings/args.yaml
+image validation,"last logged epoch, historical split",railway_faults_5class_seed240,Phase I,All,50,50,8,640,auto,yolo26n.pt,0.50263,0.30992,0.36581,0.14359,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/runs/detect/runs/detect/railway_faults_5class_seed240/results.csv | ../RailwayFaultDetection/runs/detect/runs/detect/railway_faults_5class_seed240/args.yaml
+image validation,"last logged epoch, historical split",railway_faults_v1,Phase I,All,63,100,8,640,auto,yolo26n.pt,0.54882,0.49258,0.45548,0.17377,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/runs/detect/runs/7class/railway_faults_v1/results.csv | ../RailwayFaultDetection/runs/detect/runs/7class/railway_faults_v1/args.yaml
+inventory,"current files, train",,Railway_Crack_Detection.v19i.yolo26,All,,,,,,,,,,,1869,1826,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_original/Railway_Crack_Detection.v19i.yolo26/train/images | ../RailwayFaultDetection/dataset_original/Railway_Crack_Detection.v19i.yolo26/train/labels
+inventory,"current files, train",,Railway_Crack_Detection.v19i.yolo26,railway-gap,,,,,,,,,,,1336,1826,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_original/Railway_Crack_Detection.v19i.yolo26/train/images | ../RailwayFaultDetection/dataset_original/Railway_Crack_Detection.v19i.yolo26/train/labels
+inventory,"current files, valid",,Railway_Crack_Detection.v19i.yolo26,All,,,,,,,,,,,209,229,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_original/Railway_Crack_Detection.v19i.yolo26/valid/images | ../RailwayFaultDetection/dataset_original/Railway_Crack_Detection.v19i.yolo26/valid/labels
+inventory,"current files, valid",,Railway_Crack_Detection.v19i.yolo26,railway-gap,,,,,,,,,,,195,229,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_original/Railway_Crack_Detection.v19i.yolo26/valid/images | ../RailwayFaultDetection/dataset_original/Railway_Crack_Detection.v19i.yolo26/valid/labels
+inventory,"current files, test",,Railway_Crack_Detection.v19i.yolo26,All,,,,,,,,,,,84,102,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_original/Railway_Crack_Detection.v19i.yolo26/test/images | ../RailwayFaultDetection/dataset_original/Railway_Crack_Detection.v19i.yolo26/test/labels
+inventory,"current files, test",,Railway_Crack_Detection.v19i.yolo26,railway-gap,,,,,,,,,,,77,102,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_original/Railway_Crack_Detection.v19i.yolo26/test/images | ../RailwayFaultDetection/dataset_original/Railway_Crack_Detection.v19i.yolo26/test/labels
+inventory,"current files, train",,dataset_7class,All,,,,,,,,,,,302,341,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_7class/images/train | ../RailwayFaultDetection/dataset_7class/labels/train
+inventory,"current files, train",,dataset_7class,Cracks,,,,,,,,,,,63,63,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_7class/images/train | ../RailwayFaultDetection/dataset_7class/labels/train
+inventory,"current files, train",,dataset_7class,Flakings,,,,,,,,,,,71,73,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_7class/images/train | ../RailwayFaultDetection/dataset_7class/labels/train
+inventory,"current files, train",,dataset_7class,Grooves,,,,,,,,,,,18,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_7class/images/train | ../RailwayFaultDetection/dataset_7class/labels/train
+inventory,"current files, train",,dataset_7class,Joints,,,,,,,,,,,6,10,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_7class/images/train | ../RailwayFaultDetection/dataset_7class/labels/train
+inventory,"current files, train",,dataset_7class,Shellings,,,,,,,,,,,1,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_7class/images/train | ../RailwayFaultDetection/dataset_7class/labels/train
+inventory,"current files, train",,dataset_7class,Spallings,,,,,,,,,,,35,43,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_7class/images/train | ../RailwayFaultDetection/dataset_7class/labels/train
+inventory,"current files, train",,dataset_7class,Squats,,,,,,,,,,,124,133,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_7class/images/train | ../RailwayFaultDetection/dataset_7class/labels/train
+inventory,"current files, val",,dataset_7class,All,,,,,,,,,,,77,89,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_7class/images/val | ../RailwayFaultDetection/dataset_7class/labels/val
+inventory,"current files, val",,dataset_7class,Cracks,,,,,,,,,,,6,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_7class/images/val | ../RailwayFaultDetection/dataset_7class/labels/val
+inventory,"current files, val",,dataset_7class,Flakings,,,,,,,,,,,21,22,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_7class/images/val | ../RailwayFaultDetection/dataset_7class/labels/val
+inventory,"current files, val",,dataset_7class,Grooves,,,,,,,,,,,5,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_7class/images/val | ../RailwayFaultDetection/dataset_7class/labels/val
+inventory,"current files, val",,dataset_7class,Joints,,,,,,,,,,,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_7class/images/val | ../RailwayFaultDetection/dataset_7class/labels/val
+inventory,"current files, val",,dataset_7class,Shellings,,,,,,,,,,,1,1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_7class/images/val | ../RailwayFaultDetection/dataset_7class/labels/val
+inventory,"current files, val",,dataset_7class,Spallings,,,,,,,,,,,14,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_7class/images/val | ../RailwayFaultDetection/dataset_7class/labels/val
+inventory,"current files, val",,dataset_7class,Squats,,,,,,,,,,,35,38,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_7class/images/val | ../RailwayFaultDetection/dataset_7class/labels/val
+inventory,"current files, test",,dataset_7class,All,,,,,,,,,,,40,45,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_7class/images/test | ../RailwayFaultDetection/dataset_7class/labels/test
+inventory,"current files, test",,dataset_7class,Cracks,,,,,,,,,,,5,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_7class/images/test | ../RailwayFaultDetection/dataset_7class/labels/test
+inventory,"current files, test",,dataset_7class,Flakings,,,,,,,,,,,15,15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_7class/images/test | ../RailwayFaultDetection/dataset_7class/labels/test
+inventory,"current files, test",,dataset_7class,Grooves,,,,,,,,,,,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_7class/images/test | ../RailwayFaultDetection/dataset_7class/labels/test
+inventory,"current files, test",,dataset_7class,Joints,,,,,,,,,,,2,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_7class/images/test | ../RailwayFaultDetection/dataset_7class/labels/test
+inventory,"current files, test",,dataset_7class,Shellings,,,,,,,,,,,0,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_7class/images/test | ../RailwayFaultDetection/dataset_7class/labels/test
+inventory,"current files, test",,dataset_7class,Spallings,,,,,,,,,,,1,2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_7class/images/test | ../RailwayFaultDetection/dataset_7class/labels/test
+inventory,"current files, test",,dataset_7class,Squats,,,,,,,,,,,17,18,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,../RailwayFaultDetection/dataset_7class/images/test | ../RailwayFaultDetection/dataset_7class/labels/test
+inventory,"current files, train",,yolo_seed_240,All,,,,,,,,,,,392,484,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,yolo_seed_240/train/images | yolo_seed_240/train/labels
+inventory,"current files, train",,yolo_seed_240,Cracks,,,,,,,,,,,46,70,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,yolo_seed_240/train/images | yolo_seed_240/train/labels
+inventory,"current files, train",,yolo_seed_240,Flakings,,,,,,,,,,,85,116,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,yolo_seed_240/train/images | yolo_seed_240/train/labels
+inventory,"current files, train",,yolo_seed_240,Shellings,,,,,,,,,,,95,116,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,yolo_seed_240/train/images | yolo_seed_240/train/labels
+inventory,"current files, train",,yolo_seed_240,Spallings,,,,,,,,,,,77,88,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,yolo_seed_240/train/images | yolo_seed_240/train/labels
+inventory,"current files, train",,yolo_seed_240,Squats,,,,,,,,,,,91,94,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,yolo_seed_240/train/images | yolo_seed_240/train/labels
+inventory,"current files, val",,yolo_seed_240,All,,,,,,,,,,,48,69,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,yolo_seed_240/val/images | yolo_seed_240/val/labels
+inventory,"current files, val",,yolo_seed_240,Cracks,,,,,,,,,,,13,23,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,yolo_seed_240/val/images | yolo_seed_240/val/labels
+inventory,"current files, val",,yolo_seed_240,Flakings,,,,,,,,,,,10,15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,yolo_seed_240/val/images | yolo_seed_240/val/labels
+inventory,"current files, val",,yolo_seed_240,Shellings,,,,,,,,,,,11,14,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,yolo_seed_240/val/images | yolo_seed_240/val/labels
+inventory,"current files, val",,yolo_seed_240,Spallings,,,,,,,,,,,11,12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,yolo_seed_240/val/images | yolo_seed_240/val/labels
+inventory,"current files, val",,yolo_seed_240,Squats,,,,,,,,,,,4,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,yolo_seed_240/val/images | yolo_seed_240/val/labels
+image validation,common 48 images,railway_faults_5class_342.pt,Phase II,All,,,,,,,0.3771359311972791,0.4039751552795031,0.35415846166038917,0.13810978615827385,48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,comparison.json | PROJECT_STATUS.md item 6
+image validation,"common validation, per-class AP",railway_faults_5class_342.pt,Phase II,Cracks,,,,,,,,,,0.16684840202860643,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,comparison.json
+image validation,"common validation, per-class AP",railway_faults_5class_342.pt,Phase II,Flakings,,,,,,,,,,0.0557198008953403,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,comparison.json
+image validation,"common validation, per-class AP",railway_faults_5class_342.pt,Phase II,Shellings,,,,,,,,,,0.07816696653013101,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,comparison.json
+image validation,"common validation, per-class AP",railway_faults_5class_342.pt,Phase II,Spallings,,,,,,,,,,0.1530980971768905,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,comparison.json
+image validation,"common validation, per-class AP",railway_faults_5class_342.pt,Phase II,Squats,,,,,,,,,,0.23671566416040105,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,comparison.json
+image validation,common 48 images,railway_faults_5class_342_clean.pt,Phase II,All,,,,,,,0.517531151012154,0.5528923536094663,0.5345919595854749,0.18457772930715932,48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,comparison.json | PROJECT_STATUS.md item 6
+image validation,"common validation, per-class AP",railway_faults_5class_342_clean.pt,Phase II,Cracks,,,,,,,,,,0.2958820354537029,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,comparison.json
+image validation,"common validation, per-class AP",railway_faults_5class_342_clean.pt,Phase II,Flakings,,,,,,,,,,0.06859382879370549,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,comparison.json
+image validation,"common validation, per-class AP",railway_faults_5class_342_clean.pt,Phase II,Shellings,,,,,,,,,,0.10545099723092433,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,comparison.json
+image validation,"common validation, per-class AP",railway_faults_5class_342_clean.pt,Phase II,Spallings,,,,,,,,,,0.17630501512057362,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,comparison.json
+image validation,"common validation, per-class AP",railway_faults_5class_342_clean.pt,Phase II,Squats,,,,,,,,,,0.27665676993689037,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,comparison.json
+image validation,common 48 images,railway_faults_5class_392_spallings.pt,Phase II,All,,,,,,,0.46478396662868804,0.4792551787915789,0.45350983342171747,0.16826660139756602,48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,comparison.json | PROJECT_STATUS.md item 6
+image validation,"common validation, per-class AP",railway_faults_5class_392_spallings.pt,Phase II,Cracks,,,,,,,,,,0.2836468153591953,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,comparison.json
+image validation,"common validation, per-class AP",railway_faults_5class_392_spallings.pt,Phase II,Flakings,,,,,,,,,,0.07085231437440029,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,comparison.json
+image validation,"common validation, per-class AP",railway_faults_5class_392_spallings.pt,Phase II,Shellings,,,,,,,,,,0.05095201669745576,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,comparison.json
+image validation,"common validation, per-class AP",railway_faults_5class_392_spallings.pt,Phase II,Spallings,,,,,,,,,,0.06646754812127831,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,comparison.json
+image validation,"common validation, per-class AP",railway_faults_5class_392_spallings.pt,Phase II,Squats,,,,,,,,,,0.36941431243550044,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,comparison.json
+image validation,common 48 images,railway_faults_5class_seed240.pt,Phase II,All,,,,,,,0.5462641117517402,0.34018633540372667,0.36105602443772966,0.1520064060964177,48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,comparison.json | PROJECT_STATUS.md item 6
+image validation,"common validation, per-class AP",railway_faults_5class_seed240.pt,Phase II,Cracks,,,,,,,,,,0.2290451161088647,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,comparison.json
+image validation,"common validation, per-class AP",railway_faults_5class_seed240.pt,Phase II,Flakings,,,,,,,,,,0.03967073161282205,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,comparison.json
+image validation,"common validation, per-class AP",railway_faults_5class_seed240.pt,Phase II,Shellings,,,,,,,,,,0.11695529505101118,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,comparison.json
+image validation,"common validation, per-class AP",railway_faults_5class_seed240.pt,Phase II,Spallings,,,,,,,,,,0.07216048035812114,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,comparison.json
+image validation,"common validation, per-class AP",railway_faults_5class_seed240.pt,Phase II,Squats,,,,,,,,,,0.30220040735126935,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,comparison.json
+inventory,pilot-01 development only,,M4,All,,,,,,,,,,,454,344,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m4/reprojection.csv | m4/PROGRESS.md
+inventory,historical five-class audit,,M4,All,,,,,,,,,,,440,553,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m4/real_distribution.csv
+inventory,historical five-class audit,,M4,Cracks,,,,,,,,,,,,93,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m4/real_distribution.csv
+inventory,historical five-class audit,,M4,Flakings,,,,,,,,,,,,131,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m4/real_distribution.csv
+inventory,historical five-class audit,,M4,Shellings,,,,,,,,,,,,130,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m4/real_distribution.csv
+inventory,historical five-class audit,,M4,Spallings,,,,,,,,,,,,100,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m4/real_distribution.csv
+inventory,historical five-class audit,,M4,Squats,,,,,,,,,,,,99,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m4/real_distribution.csv
+inventory,B incl provisional,,M4.5,Cracks,,,,,,,,,,,9,11,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,R62 accepted,,M6.2,Cracks,,,,,,,,,,,7,7,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,after reservations,,M6.2,Cracks,,,,,,,,,,,6,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,synthetic,,M6.2,Cracks,,,,,,,,,,,8,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,B incl provisional,,M4.5,Flakings,,,,,,,,,,,50,51,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,R62 accepted,,M6.2,Flakings,,,,,,,,,,,55,57,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,after reservations,,M6.2,Flakings,,,,,,,,,,,3,4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,synthetic,,M6.2,Flakings,,,,,,,,,,,8,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,B incl provisional,,M4.5,Shellings,,,,,,,,,,,21,30,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,R62 accepted,,M6.2,Shellings,,,,,,,,,,,49,64,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,after reservations,,M6.2,Shellings,,,,,,,,,,,27,33,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,synthetic,,M6.2,Shellings,,,,,,,,,,,20,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,B incl provisional,,M4.5,Spallings,,,,,,,,,,,22,22,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,R62 accepted,,M6.2,Spallings,,,,,,,,,,,292,292,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,after reservations,,M6.2,Spallings,,,,,,,,,,,264,264,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,synthetic,,M6.2,Spallings,,,,,,,,,,,44,44,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,B incl provisional,,M4.5,Squats,,,,,,,,,,,46,48,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,R62 accepted,,M6.2,Squats,,,,,,,,,,,190,192,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,after reservations,,M6.2,Squats,,,,,,,,,,,162,164,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,synthetic,,M6.2,Squats,,,,,,,,,,,20,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,B incl provisional,,M4.5,Healthy,,,,,,,,,,,6,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,R62 accepted,,M6.2,Healthy,,,,,,,,,,,6,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,after reservations,,M6.2,Healthy,,,,,,,,,,,6,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,synthetic,,M6.2,Healthy,,,,,,,,,,,17,0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,B incl provisional,,M4.5,Total,,,,,,,,,,,154,162,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,R62 accepted,,M6.2,Total,,,,,,,,,,,599,612,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,after reservations,,M6.2,Total,,,,,,,,,,,468,471,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,synthetic,,M6.2,Total,,,,,,,,,,,117,100,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v62/README.md
+inventory,real,,M6.3.1,Cracks,,,,,,,,,,,6,6,,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v631/distribution.csv
+inventory,synthetic,,M6.3.1,Cracks,,,,,,,,,,,8,8,,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v631/distribution.csv
+inventory,real,,M6.3.1,Flakings,,,,,,,,,,,3,4,,3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v631/distribution.csv
+inventory,synthetic,,M6.3.1,Flakings,,,,,,,,,,,8,8,,8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v631/distribution.csv
+inventory,real,,M6.3.1,Shellings,,,,,,,,,,,27,33,,27,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v631/distribution.csv
+inventory,synthetic,,M6.3.1,Shellings,,,,,,,,,,,20,20,,20,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v631/distribution.csv
+inventory,real,,M6.3.1,Spallings,,,,,,,,,,,264,264,,264,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v631/distribution.csv
+inventory,synthetic,,M6.3.1,Spallings,,,,,,,,,,,44,44,,44,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v631/distribution.csv
+inventory,real,,M6.3.1,Squats,,,,,,,,,,,162,164,,159,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v631/distribution.csv
+inventory,synthetic,,M6.3.1,Squats,,,,,,,,,,,20,20,,16,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v631/distribution.csv
+inventory,real,,M6.3.1,Healthy,,,,,,,,,,,6,0,,6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v631/distribution.csv
+inventory,synthetic,,M6.3.1,Healthy,,,,,,,,,,,17,0,,17,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v631/distribution.csv
+fine-tuning,"executed, development only",B,M5,All,10,,2,640,AdamW,A,,,,,,,,,1540,0,4,0.0002,True,17,193,193,180.1614141,35.24928774928775,58,372.96923828125,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m5/config.json | m6/v64/training-summary.csv | m6/v64/TRAINING.md
+fine-tuning,"executed, development only",C1,M6.4,All,3,,2,640,AdamW,A,,,,,,,,,288,0,4,5e-05,True,17,36,36,34.46602840000014,27.2,55,307.01220703125,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v631/C1.json | m6/v64/training-summary.csv | m6/v64/TRAINING.md
+fine-tuning,"executed, development only",C2,M6.4,All,3,,2,640,AdamW,A,,,,,,,,,216,72,4,5e-05,True,17,36,36,33.145152699999926,27.484615384615385,57,307.01220703125,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,m6/v631/C2.json | m6/v64/training-summary.csv | m6/v64/TRAINING.md
+event,M3 live,M3 configuration,trial,All,,,,,,,0.7368421052631579,0.56,,,,,,,,,,,,,,,,,,,14,5,11,0.6363636363636364,6.172379610568447,0,,,,,,,,,,,,,,,,,,,,,,,,m3/runs.csv
+event,M3 live,M3 configuration,shade,All,,,,,,,0.6666666666666666,0.56,,,,,,,,,,,,,,,,,,,14,7,11,0.6086956521739131,6.874875408010445,0,,,,,,,,,,,,,,,,,,,,,,,,m3/runs.csv
+event,M3 live,M3 configuration,angle,All,,,,,,,0.7222222222222222,0.52,,,,,,,,,,,,,,,,,,,13,5,12,0.6046511627906976,7.164185266536016,0,,,,,,,,,,,,,,,,,,,,,,,,m3/runs.csv
+event,M3 live,M3 configuration,field,All,,,,,,,0.782608695652174,0.72,,,,,,,,,,,,,,,,,,,18,5,7,0.75,9.99913591843714,0,,,,,,,,,,,,,,,,,,,,,,,,m3/runs.csv
+event,cached fixed,A,owner43,All,,,,,,,0.7777777777777778,0.56,,,,,,,,,,,,,,,,,,,14,4,11,0.6511627906976745,9.554152348682784,0,,,,,,,,,,,,,,,,,,,,,,,,m5/comparison.csv
+event,cached fixed,B,owner43,All,,,,,,,0.8888888888888888,0.32,,,,,,,,,,,,,,,,,,,8,1,17,0.47058823529411764,17.514888037441466,0,,,,,,,,,,,,,,,,,,,,,,,,m5/comparison.csv
+event,cached fixed,A,field,All,,,,,,,0.782608695652174,0.72,,,,,,,,,,,,,,,,,,,18,5,7,0.75,10.002650990119859,0,,,,,,,,,,,,,,,,,,,,,,,,m5/comparison.csv
+event,cached fixed,B,field,All,,,,,,,0.6111111111111112,0.44,,,,,,,,,,,,,,,,,,,11,7,14,0.5116279069767442,14.522163382278265,0,,,,,,,,,,,,,,,,,,,,,,,,m5/comparison.csv
+event,cached fixed,A,field,All,,,,,,,0.782608695652174,0.72,,,,,,,,,,,,,,,,,,,18,5,7,0.75,10.002650990119859,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v64/metrics.csv
+event,cached fixed,B,field,All,,,,,,,0.6111111111111112,0.44,,,,,,,,,,,,,,,,,,,11,7,14,0.5116279069767442,14.522163382278265,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v64/metrics.csv
+event,cached fixed,C1,field,All,,,,,,,0.08333333333333333,0.84,,,,,,,,,,,,,,,,,,,21,231,4,0.15162454873646208,13.860668301633032,1,,,,,,,,,,,,,,,,,,,,,,,,m6/v64/metrics.csv
+event,cached fixed,C2,field,All,,,,,,,0.11538461538461539,0.84,,,,,,,,,,,,,,,,,,,21,161,4,0.2028985507246377,14.906818409201033,1,,,,,,,,,,,,,,,,,,,,,,,,m6/v64/metrics.csv
+event,cached fixed,A,owner43,All,,,,,,,0.7777777777777778,0.56,,,,,,,,,,,,,,,,,,,14,4,11,0.6511627906976745,9.554152348682784,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v64/metrics.csv
+event,cached fixed,B,owner43,All,,,,,,,0.8888888888888888,0.32,,,,,,,,,,,,,,,,,,,8,1,17,0.47058823529411764,17.514888037441466,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v64/metrics.csv
+event,cached fixed,C1,owner43,All,,,,,,,0.05905511811023622,0.6,,,,,,,,,,,,,,,,,,,15,239,10,0.10752688172043011,17.095871425786832,2,,,,,,,,,,,,,,,,,,,,,,,,m6/v64/metrics.csv
+event,cached fixed,C2,owner43,All,,,,,,,0.08241758241758242,0.6,,,,,,,,,,,,,,,,,,,15,167,10,0.14492753623188406,16.32622971107233,2,,,,,,,,,,,,,,,,,,,,,,,,m6/v64/metrics.csv
+event,cached Original,A,field,All,,,,,,,0.782608695652174,0.72,,,,,,,,,,,,,,,,,,,18,5,7,0.75,10.002650990119859,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Original,B,field,All,,,,,,,0.6111111111111112,0.44,,,,,,,,,,,,,,,,,,,11,7,14,0.5116279069767442,14.522163382278265,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Original,C1,field,All,,,,,,,0.08333333333333333,0.84,,,,,,,,,,,,,,,,,,,21,231,4,0.15162454873646208,13.860668301633032,1,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Original,C2,field,All,,,,,,,0.11538461538461539,0.84,,,,,,,,,,,,,,,,,,,21,161,4,0.2028985507246377,14.906818409201033,1,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Calibration,A,field,All,,,,,,,0.782608695652174,0.72,,,,,,,,,,,,,,,,,,,18,5,7,0.75,10.002650990119859,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Calibration,B,field,All,,,,,,,0.6111111111111112,0.44,,,,,,,,,,,,,,,,,,,11,7,14,0.5116279069767442,14.522163382278265,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Calibration,C1,field,All,,,,,,,0.875,0.84,,,,,,,,,,,,,,,,,,,21,3,4,0.8571428571428571,13.860668301633032,1,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Calibration,C2,field,All,,,,,,,0.8076923076923077,0.84,,,,,,,,,,,,,,,,,,,21,5,4,0.8235294117647058,14.906818409201033,1,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Geometry,A,field,All,,,,,,,0.782608695652174,0.72,,,,,,,,,,,,,,,,,,,18,5,7,0.75,10.002650990119859,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Geometry,B,field,All,,,,,,,0.6111111111111112,0.44,,,,,,,,,,,,,,,,,,,11,7,14,0.5116279069767442,14.522163382278265,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Geometry,C1,field,All,,,,,,,0.875,0.84,,,,,,,,,,,,,,,,,,,21,3,4,0.8571428571428571,13.860668301633032,1,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Geometry,C2,field,All,,,,,,,0.8076923076923077,0.84,,,,,,,,,,,,,,,,,,,21,5,4,0.8235294117647058,14.906818409201033,1,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Image,A,field,All,,,,,,,0.782608695652174,0.72,,,,,,,,,,,,,,,,,,,18,5,7,0.75,10.002650990119859,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Image,B,field,All,,,,,,,0.6111111111111112,0.44,,,,,,,,,,,,,,,,,,,11,7,14,0.5116279069767442,14.522163382278265,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Image,C1,field,All,,,,,,,0.08333333333333333,0.84,,,,,,,,,,,,,,,,,,,21,231,4,0.15162454873646208,13.860668301633032,1,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Image,C2,field,All,,,,,,,0.11538461538461539,0.84,,,,,,,,,,,,,,,,,,,21,161,4,0.2028985507246377,14.906818409201033,1,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Hybrid,A,field,All,,,,,,,0.782608695652174,0.72,,,,,,,,,,,,,,,,,,,18,5,7,0.75,10.002650990119859,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Hybrid,B,field,All,,,,,,,0.6111111111111112,0.44,,,,,,,,,,,,,,,,,,,11,7,14,0.5116279069767442,14.522163382278265,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Hybrid,C1,field,All,,,,,,,0.08333333333333333,0.84,,,,,,,,,,,,,,,,,,,21,231,4,0.15162454873646208,13.860668301633032,1,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Hybrid,C2,field,All,,,,,,,0.11538461538461539,0.84,,,,,,,,,,,,,,,,,,,21,161,4,0.2028985507246377,14.906818409201033,1,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Consensus,A,field,All,,,,,,,0.782608695652174,0.72,,,,,,,,,,,,,,,,,,,18,5,7,0.75,10.002650990119859,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Consensus,B,field,All,,,,,,,0.6111111111111112,0.44,,,,,,,,,,,,,,,,,,,11,7,14,0.5116279069767442,14.522163382278265,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Consensus,C1,field,All,,,,,,,0.875,0.84,,,,,,,,,,,,,,,,,,,21,3,4,0.8571428571428571,13.860668301633032,1,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Consensus,C2,field,All,,,,,,,0.8076923076923077,0.84,,,,,,,,,,,,,,,,,,,21,5,4,0.8235294117647058,14.906818409201033,1,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Fused,A,field,All,,,,,,,0.782608695652174,0.72,,,,,,,,,,,,,,,,,,,18,5,7,0.75,10.002650990119859,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Fused,B,field,All,,,,,,,0.6111111111111112,0.44,,,,,,,,,,,,,,,,,,,11,7,14,0.5116279069767442,14.522163382278265,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Fused,C1,field,All,,,,,,,0.875,0.84,,,,,,,,,,,,,,,,,,,21,3,4,0.8571428571428571,13.860668301633032,1,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Fused,C2,field,All,,,,,,,0.8076923076923077,0.84,,,,,,,,,,,,,,,,,,,21,5,4,0.8235294117647058,14.906818409201033,1,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Original,A,owner43,All,,,,,,,0.7777777777777778,0.56,,,,,,,,,,,,,,,,,,,14,4,11,0.6511627906976745,9.554152348682784,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Original,B,owner43,All,,,,,,,0.8888888888888888,0.32,,,,,,,,,,,,,,,,,,,8,1,17,0.47058823529411764,17.514888037441466,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Original,C1,owner43,All,,,,,,,0.05905511811023622,0.6,,,,,,,,,,,,,,,,,,,15,239,10,0.10752688172043011,17.095871425786832,2,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Original,C2,owner43,All,,,,,,,0.08241758241758242,0.6,,,,,,,,,,,,,,,,,,,15,167,10,0.14492753623188406,16.32622971107233,2,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Calibration,A,owner43,All,,,,,,,0.7777777777777778,0.56,,,,,,,,,,,,,,,,,,,14,4,11,0.6511627906976745,9.554152348682784,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Calibration,B,owner43,All,,,,,,,0.8888888888888888,0.32,,,,,,,,,,,,,,,,,,,8,1,17,0.47058823529411764,17.514888037441466,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Calibration,C1,owner43,All,,,,,,,0.625,0.6,,,,,,,,,,,,,,,,,,,15,9,10,0.6122448979591837,17.095871425786832,2,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Calibration,C2,owner43,All,,,,,,,0.6,0.6,,,,,,,,,,,,,,,,,,,15,10,10,0.6,16.32622971107233,2,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Geometry,A,owner43,All,,,,,,,0.7777777777777778,0.56,,,,,,,,,,,,,,,,,,,14,4,11,0.6511627906976745,9.554152348682784,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Geometry,B,owner43,All,,,,,,,0.8888888888888888,0.32,,,,,,,,,,,,,,,,,,,8,1,17,0.47058823529411764,17.514888037441466,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Geometry,C1,owner43,All,,,,,,,0.625,0.6,,,,,,,,,,,,,,,,,,,15,9,10,0.6122448979591837,17.095871425786832,2,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Geometry,C2,owner43,All,,,,,,,0.6,0.6,,,,,,,,,,,,,,,,,,,15,10,10,0.6,16.32622971107233,2,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Image,A,owner43,All,,,,,,,0.7777777777777778,0.56,,,,,,,,,,,,,,,,,,,14,4,11,0.6511627906976745,9.554152348682784,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Image,B,owner43,All,,,,,,,0.8888888888888888,0.32,,,,,,,,,,,,,,,,,,,8,1,17,0.47058823529411764,17.514888037441466,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Image,C1,owner43,All,,,,,,,0.05905511811023622,0.6,,,,,,,,,,,,,,,,,,,15,239,10,0.10752688172043011,17.095871425786832,2,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Image,C2,owner43,All,,,,,,,0.08241758241758242,0.6,,,,,,,,,,,,,,,,,,,15,167,10,0.14492753623188406,16.32622971107233,2,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Hybrid,A,owner43,All,,,,,,,0.7777777777777778,0.56,,,,,,,,,,,,,,,,,,,14,4,11,0.6511627906976745,9.554152348682784,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Hybrid,B,owner43,All,,,,,,,0.8888888888888888,0.32,,,,,,,,,,,,,,,,,,,8,1,17,0.47058823529411764,17.514888037441466,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Hybrid,C1,owner43,All,,,,,,,0.05905511811023622,0.6,,,,,,,,,,,,,,,,,,,15,239,10,0.10752688172043011,17.095871425786832,2,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Hybrid,C2,owner43,All,,,,,,,0.08241758241758242,0.6,,,,,,,,,,,,,,,,,,,15,167,10,0.14492753623188406,16.32622971107233,2,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Consensus,A,owner43,All,,,,,,,0.7777777777777778,0.56,,,,,,,,,,,,,,,,,,,14,4,11,0.6511627906976745,9.554152348682784,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Consensus,B,owner43,All,,,,,,,0.8888888888888888,0.32,,,,,,,,,,,,,,,,,,,8,1,17,0.47058823529411764,17.514888037441466,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Consensus,C1,owner43,All,,,,,,,0.625,0.6,,,,,,,,,,,,,,,,,,,15,9,10,0.6122448979591837,17.095871425786832,2,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Consensus,C2,owner43,All,,,,,,,0.6,0.6,,,,,,,,,,,,,,,,,,,15,10,10,0.6,16.32622971107233,2,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Fused,A,owner43,All,,,,,,,0.7777777777777778,0.56,,,,,,,,,,,,,,,,,,,14,4,11,0.6511627906976745,9.554152348682784,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Fused,B,owner43,All,,,,,,,0.8888888888888888,0.32,,,,,,,,,,,,,,,,,,,8,1,17,0.47058823529411764,17.514888037441466,0,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Fused,C1,owner43,All,,,,,,,0.625,0.6,,,,,,,,,,,,,,,,,,,15,9,10,0.6122448979591837,17.095871425786832,2,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,cached Fused,C2,owner43,All,,,,,,,0.6,0.6,,,,,,,,,,,,,,,,,,,15,10,10,0.6,16.32622971107233,2,,,,,,,,,,,,,,,,,,,,,,,,m6/v65/metrics.csv
+event,live 725,A,field,All,,,,,,,0.7727272727272727,0.68,,,,,,,,,,,,,,,,27.952343952343952,52.0,,17,5,8,0.723404255319149,10.095938230682464,0,field-20261223-103553-888,98.75,98.73938966274494,8.502172656264406,99.98885219881294,99.99139020490504,494.176,386.81377220000013,0.2000000000001194,31.112005128207276,43.29999999981737,19.9630947886917,64.28386700755354,275.9955000001355,0,0,,3861,0,0,0,,,m72/v725/field.json
+event,live 726,A,field,All,,,,,,,0.782608695652174,0.72,,,,,,,,,,,,,,,,30.83419689119171,49.0,,18,5,7,0.75,10.00265099034891,0,field-20261223-110800-457,98.75,98.73938966274483,8.502172656250195,99.97986765599988,99.99139020490506,494.176,350.8818119999996,0.20000000000011936,26.497572020718195,35.85620999965613,22.001710365084435,75.47861360415284,275.7689999998547,0,0,Failed,3860,0,0,0,,,m72/v726/field.json
+event,live 726 by class,A,field,Cracks,,,,,,,1.0,1.0,,,,,,,,,,,,,,,,,,,5,0,0,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,m72/v726/field-events.csv | m72/v726/field-targets.csv
+event,live 726 by class,A,field,Flakings,,,,,,,1.0,0.8,,,,,,,,,,,,,,,,,,,4,0,1,0.8888888888888888,,,,,,,,,,,,,,,,,,,,,,,,,,m72/v726/field-events.csv | m72/v726/field-targets.csv
+event,live 726 by class,A,field,Shellings,,,,,,,1.0,0.6,,,,,,,,,,,,,,,,,,,3,0,2,0.75,,,,,,,,,,,,,,,,,,,,,,,,,,m72/v726/field-events.csv | m72/v726/field-targets.csv
+event,live 726 by class,A,field,Spallings,,,,,,,0.3333333333333333,0.2,,,,,,,,,,,,,,,,,,,1,2,4,0.25,,,,,,,,,,,,,,,,,,,,,,,,,,m72/v726/field-events.csv | m72/v726/field-targets.csv
+event,live 726 by class,A,field,Squats,,,,,,,0.625,1.0,,,,,,,,,,,,,,,,,,,5,3,0,0.7692307692307693,,,,,,,,,,,,,,,,,,,,,,,,,,m72/v726/field-events.csv | m72/v726/field-targets.csv
+event,live 725,A,owner43,All,,,,,,,0.7777777777777778,0.56,,,,,,,,,,,,,,,,30.764050764050765,50.0,,14,4,11,0.6511627906976745,8.690032389455418,0,owner43-20261223-104420-608,98.75,98.73938966274504,8.502172656292828,99.98885219881292,99.99139020490502,494.176,358.94495430000006,0.2000000000001199,27.548444055946995,37.64019999971424,21.513047913040406,72.59938150910747,280.56089999972755,0,0,,3861,0,1,0,,,m72/v725/owner43.json
+event,live 726,A,owner43,All,,,,,,,0.7777777777777778,0.56,,,,,,,,,,,,,,,,31.598445595854923,50.0,,14,4,11,0.6511627906976745,9.554152351392284,0,owner43-20261223-111534-448,98.75,98.7393896627451,8.502172656307039,99.97986765599983,99.991390204905,494.192,351.42471079999996,0.20000000000012028,26.468562461142202,35.49535499978446,21.967721001820912,75.56133820777563,277.05839999998716,0,0,Stopped,3860,0,0,0,,,m72/v726/owner43.json
+event,live 726 by class,A,owner43,Cracks,,,,,,,0.8333333333333334,1.0,,,,,,,,,,,,,,,,,,,5,1,0,0.9090909090909091,,,,,,,,,,,,,,,,,,,,,,,,,,m72/v726/owner43-events.csv | m72/v726/owner43-targets.csv
+event,live 726 by class,A,owner43,Flakings,,,,,,,0.8,0.8,,,,,,,,,,,,,,,,,,,4,1,1,0.8,,,,,,,,,,,,,,,,,,,,,,,,,,m72/v726/owner43-events.csv | m72/v726/owner43-targets.csv
+event,live 726 by class,A,owner43,Shellings,,,,,,,0.5,0.2,,,,,,,,,,,,,,,,,,,1,1,4,0.2857142857142857,,,,,,,,,,,,,,,,,,,,,,,,,,m72/v726/owner43-events.csv | m72/v726/owner43-targets.csv
+event,live 726 by class,A,owner43,Spallings,,,,,,,0.5,0.2,,,,,,,,,,,,,,,,,,,1,1,4,0.2857142857142857,,,,,,,,,,,,,,,,,,,,,,,,,,m72/v726/owner43-events.csv | m72/v726/owner43-targets.csv
+event,live 726 by class,A,owner43,Squats,,,,,,,1.0,0.6,,,,,,,,,,,,,,,,,,,3,0,2,0.75,,,,,,,,,,,,,,,,,,,,,,,,,,m72/v726/owner43-events.csv | m72/v726/owner43-targets.csv
+verification,unittest,,M7.2.6,All,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,93,0,m72\v726\previous.log
+verification,unittest,,M7.2.6,All,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,7,0,m72\v726\edges.log
+verification,unittest,,M7.2.6,All,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,22,0,m72\v726\integration.txt
+verification,unittest,,M7.2.6,All,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,7,0,m72\v726\supplement.log
+verification,unittest,,M7.2.6,All,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,6,0,m72\v726\targeted-final.log
+verification,unittest,,M7.2.6,All,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,5,0,m72\v726\final.log
+verification,archived source equality script,,M7.2.6,All,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1,m72/v726/streams.log

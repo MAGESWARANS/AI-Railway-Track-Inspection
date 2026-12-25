@@ -1,0 +1,17 @@
+﻿stateDiagram-v2
+ [*] --> Idle
+ Idle --> Auto : Authorized start
+ Idle --> Manual : Held direction
+ Auto --> Paused : Pause or communication loss
+ Paused --> Auto : Stationary explicit resume
+ Auto --> Complete : Destination
+ Complete --> Idle : End of mission
+ Auto --> Idle : Stop or obstacle
+ Paused --> Idle : Stop
+ Manual --> Idle : Release, expiry, obstacle or lost link
+ Idle --> Latched : Emergency
+ Auto --> Latched : Emergency
+ Paused --> Latched : Emergency
+ Manual --> Latched : Emergency
+ Complete --> Latched : Emergency
+ Latched --> Idle : Stationary explicit reset

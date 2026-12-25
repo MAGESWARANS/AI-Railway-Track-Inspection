@@ -1,0 +1,13 @@
+﻿flowchart LR
+ W[Webots world] --> S[Paired cameras and pose sensors]
+ S --> C[Inspection controller]
+ C --> M[Rotational motors]
+ M --> W
+ C --> A[Model A and Fusion]
+ A --> E[Mission files]
+ E --> R[Report worker]
+ C <--> B[Local file bus]
+ B <--> F[Flask]
+ F <--> D[Operator browser]
+ E --> V[Offline audit]
+ T[Placement ledger] --> V

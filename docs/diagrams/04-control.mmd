@@ -1,0 +1,13 @@
+﻿flowchart TD
+ A[Command] --> B{Stop or emergency?}
+ B -->|Yes| S[Zero motor request]
+ B -->|No| C[Check authorization and expiry]
+ C --> D{Valid mode?}
+ D -->|Auto| E[Route and launch phase]
+ D -->|Manual| F[Held direction and deadline]
+ D -->|No| R[Reject]
+ E --> G[Drive checks each step]
+ F --> G
+ G -->|Unsafe| S
+ G -->|Clear| H[Approach limit and ramp]
+ H --> M[Four wheel velocity commands]

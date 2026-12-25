@@ -1,0 +1,12 @@
+﻿flowchart LR
+ S[Status and preview] --> B[Dashboard]
+ F[Confirmed defect position] --> G[Simulated latitude and longitude]
+ G --> R[Records JSON]
+ R --> B
+ B --> L[Details, Maps and sharing]
+ M[Completed mission JSON] --> E[Check event count]
+ R --> E
+ E --> W[Report writer]
+ P[Annotated JPEGs] --> W
+ W --> D[PDF, CSV and JSON]
+ D --> B
